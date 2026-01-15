@@ -1,0 +1,15 @@
+python -m pip install -r  requirements.txt
+
+
+*******
+compte atlas: fatmabenaissa1@gmail.com   --> fatma-->fatma123
+
+
+
+******
+account user: fatma@gmail.com  -->123456789
+
+
+-->python predict.py "{\"chest_pain\": 1, \"difficulty_breathing\": 1, \"age\": 65}"
+
+{"priority": "RED", "confidence": 100.0, "explanation": "Chest pain with difficulty breathing (possible cardiac event)", "wait_time_estimate": "Immediate", "probabilities": {"RED": 100.0, "ORANGE": 0.0, "GREEN": 0.0}}

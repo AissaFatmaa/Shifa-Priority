@@ -1,0 +1,62 @@
+{
+  "features": [
+    "chest_pain",
+    "difficulty_breathing",
+    "severe_bleeding",
+    "fever_level",
+    "pain_level",
+    "dizziness",
+    "vomiting",
+    "age",
+    "has_diabetes",
+    "has_hypertension"
+  ],
+  "accuracy": 0.96,
+  "classes": [
+    "RED",
+    "ORANGE",
+    "GREEN"
+  ],
+  "feature_importance": [
+    {
+      "feature": "pain_level",
+      "importance": 0.2881261288922389
+    },
+    {
+      "feature": "chest_pain",
+      "importance": 0.21283218730120662
+    },
+    {
+      "feature": "severe_bleeding",
+      "importance": 0.1700653179579874
+    },
+    {
+      "feature": "difficulty_breathing",
+      "importance": 0.16632168103303183
+    },
+    {
+      "feature": "age",
+      "importance": 0.08814678617276564
+    },
+    {
+      "feature": "has_hypertension",
+      "importance": 0.03609247830820427
+    },
+    {
+      "feature": "fever_level",
+      "importance": 0.03148875272607865
+    },
+    {
+      "feature": "vomiting",
+      "importance": 0.006926667608486685
+    },
+    {
+      "feature": "dizziness",
+      "importance": 0.0
+    },
+    {
+      "feature": "has_diabetes",
+      "importance": 0.0
+    }
+  ]
+}
